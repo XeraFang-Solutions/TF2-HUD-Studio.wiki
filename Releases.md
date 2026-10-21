@@ -5,7 +5,7 @@
 one has a portable build for Windows (x64 `.exe`), Linux (x86_64 AppImage) and macOS (universal `.app` in a zip).
 
 ## Cutting edge
-The [cutting-edge](https://github.com/XeraFang-Solutions/TF2-HUD-Studio/Actions) pre-release is
+The [cutting-edge](https://github.com/XeraFang-Solutions/TF2-HUD-Studio/releases/tag/cutting-edge) pre-release is
 rebuilt from the newest commit on `main` after every push. Its version is the stable version plus the commit, for
 example `1.0.0-edge.g1a2b3c4`. Settings show the version, so bug reports can name the exact build.
 
